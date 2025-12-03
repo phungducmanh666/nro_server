@@ -1,0 +1,24 @@
+{
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+        "source.organizeImports": "explicit" // Hoặc true
+    },
+    "[java]": {
+        "editor.defaultFormatter": "redhat.java" // Formatter từ Language Support for Java(TM) by Red Hat
+        // Bạn có thể tùy chỉnh thêm các quy tắc format của Java (sử dụng Eclipse Formatter Profile)
+        // Nếu muốn dùng Eclipse Formatter Profile (ví dụ Google Style):
+        // "java.format.settings.url": "https://raw.githubusercontent.com/google/styleguide/gh-pages/eclipse-java-google-style.xml",
+        // "java.format.settings.profile": "GoogleStyle"
+    },
+    "[xml]": {
+        // Nếu bạn dùng extension XML Language Support by Red Hat:
+        "editor.defaultFormatter": "redhat.vscode-xml"
+        
+        // Hoặc nếu bạn dùng Prettier (cần cài đặt Prettier extension):
+        // "editor.defaultFormatter": "esbenp.prettier-vscode",
+    },
+    "xml.format.enabled": true,
+    "xml.format.indentationSize": 4, // Số khoảng trắng khi thụt lề
+    "xml.format.preserveContent": false // Có thể điều chỉnh thêm
+}
